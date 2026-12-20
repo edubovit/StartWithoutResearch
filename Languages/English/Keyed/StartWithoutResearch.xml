@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SWR_StartWithoutResearch>Start without research</SWR_StartWithoutResearch>
+  <SWR_StartWithoutResearchTip>Skip starting research and applied techprints from your faction, ideoligion and scenario. Your tech level and research costs stay the same.\n\nMake sure someone can research. You'll need to unlock technologies to build mech rechargers or replace gravship parts.</SWR_StartWithoutResearchTip>
+</LanguageData>

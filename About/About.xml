@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Start Without Research</name>
+  <author>edubovit</author>
+  <packageId>edubovit.StartWithoutResearch</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+  </loadAfter>
+  <description>Adds a checkbox to the new-game storyteller screen. Choose any regular scenario and tick “Start without research” to skip starting projects and applied techprints. Your faction, tech level and research costs stay the same. The option starts off for each new game.</description>
+</ModMetaData>

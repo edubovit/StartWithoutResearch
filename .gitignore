@@ -1,0 +1,22 @@
+# Build outputs and local IDE settings
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.dll
+!/1.7/Assemblies/StartWithoutResearch.dll
+
+# Local game, test and distribution files
+Config/
+Saves/
+*.rws
+*.log
+*.zip
+.env
+.env.*
+Thumbs.db
+.DS_Store
